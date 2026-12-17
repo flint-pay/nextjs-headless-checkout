@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 484" width="1120" height="484" role="img" aria-labelledby="title description">
+  <title id="title">Cedar &amp; Stone · A reward at checkout</title>
+  <desc id="description">A buyer spends 250 Bean Club points on a $5 reward. The $35 online brewing class now costs $30 before tax.</desc>
+  <style>
+    text { fill: #26241c; font: 21px Arial, sans-serif; }
+    .heading { font: bold 37px Georgia, serif; }
+    .caption { font: bold 15px Arial, sans-serif; letter-spacing: 2.3px; }
+    .label { font-weight: bold; }
+    .note { fill: #675e50; font-size: 19px; }
+    .right { text-anchor: end; }
+    .green { fill: #1f5a3d; }
+    .cream { fill: #fffdf9; }
+    .pale { fill: #f6d59b; }
+  </style>
+  <rect width="1120" height="484" rx="22" fill="#eee6d8"/>
+  <g transform="translate(48 39)">
+    <g transform="rotate(33 12 9)">
+      <ellipse cx="12" cy="6" rx="9" ry="13" fill="#1f5a3d"/>
+      <path d="M11-6C18 1 5 8 13 18" stroke="#eee6d8" stroke-width="2" fill="none"/>
+    </g>
+    <text x="36" y="12" class="caption green">CEDAR &amp; STONE</text>
+    <text y="72" class="heading">Use your beans</text>
+    <g transform="translate(0 110)">
+      <path d="M16 0H432Q448 0 448 16V170A16 16 0 0 0 448 202V268Q448 284 432 284H16Q0 284 0 268V202A16 16 0 0 0 0 170V16Q0 0 16 0Z" fill="#194c36"/>
+      <text x="29" y="46" class="caption pale">BEAN CLUB</text>
+      <text x="27" y="116" class="cream" style="font:bold 63px Georgia,serif">$5 off</text>
+      <text x="30" y="151" class="cream">your order</text>
+      <g transform="translate(358 93) rotate(26)" fill="none" stroke="#f3ce96" stroke-width="2.7" stroke-linecap="round">
+        <circle r="59" stroke-width="1.6"/>
+        <circle r="51" stroke-width="1.4" stroke-dasharray="2 6"/>
+        <ellipse rx="25" ry="36" fill="#edc58a" stroke="none"/>
+        <path d="M-1-35C26-13-25 13 1 35" stroke="#194c36" stroke-width="4.5"/>
+        <path d="M-16-9Q-16-21-6-25M15 11Q14 20 9 23" stroke="#fff0c6"/>
+      </g>
+      <path d="M24 186H424" stroke="#88aa8f" stroke-width="1.5" stroke-dasharray="5 6"/>
+      <text x="30" y="243" class="cream" style="font-size:25px;font-weight:bold">250 beans</text>
+      <circle cx="300" cy="235" r="12" fill="#f9e0b4"/>
+      <path d="M294 235L298.5 239L306 231" fill="none" stroke="#194c36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="323" y="242" class="cream label">Applied</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#886843" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M516 291H556M546 281L556 291L546 301"/>
+  </g>
+  <g transform="translate(577 24)">
+    <rect width="519" height="436" rx="16" fill="#fffdf9"/>
+    <text x="32" y="51" class="caption green">CHECKOUT</text>
+    <text x="32" y="104" class="heading">Order summary</text>
+    <path d="M32 133H487M32 246H487M32 328H487" stroke="#ded3c1" stroke-width="1.5"/>
+    <g transform="translate(32 151)">
+      <rect width="76" height="76" rx="10" fill="#efe5d6"/>
+      <path d="M15 12H61L47 34H29Z" fill="#bd7950"/>
+      <path d="M16 13H60M26 19L33 30M36 19L38 30M47 19L44 30" fill="none" stroke="#934e32" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M20 35H56M26 36V45L20 57Q17 64 26 64H50Q59 64 56 57L50 45V36" fill="none" stroke="#235941" stroke-linecap="round" stroke-width="3"/>
+      <path d="M27 52H49L53 60H23Z" fill="#704732"/>
+      <path d="M38 39Q31 48 38 48Q45 48 38 39" fill="#704732"/>
+    </g>
+    <text x="124" y="182" class="label">Online brewing class</text>
+    <text x="124" y="213" class="note">Qty 1</text>
+    <text x="487" y="182" class="right label">$35.00</text>
+    <g transform="translate(33 272)" fill="none" stroke="#1f5a3d" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0 0H14L28 14L14 28L0 14Z"/><circle cx="8" cy="8" r="2.3"/>
+    </g>
+    <text x="77" y="295" class="green">Bean Club reward</text>
+    <text x="487" y="295" class="right label green">−$5.00</text>
+    <text x="32" y="390" class="label" style="font-size:23px">Total before tax</text>
+    <text x="487" y="392" class="right heading">$30.00</text>
+  </g>
+</svg>
