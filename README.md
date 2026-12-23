@@ -72,7 +72,7 @@ The server creates a headless checkout session. Customers can choose delivery or
 
 ## Limits
 
-- Test mode only. The example pins the beta SDK `@flintpay/node@8.0.0-beta.19`. Its API can change. Use test details and an inbox you control. The sandbox can send verification codes and receipts.
+- Test mode only. The example pins the beta SDK `@flintpay/node@9.0.0-beta.1`. Its API can change. Use test details and an inbox you control. The sandbox can send verification codes and receipts.
 - Run one long-lived Node.js process. The app uses local SQLite files for sessions, buyer data, and checkout credentials. Replace the sample sign-in and protect stored data before adapting it for real buyers.
 - Payment requires JavaScript. Wallets need a registered HTTPS domain. ACH debit requires activation, Affirm requires eligibility, and automatic tax requires a connection.
 - The optional `npm run setup -- --check` creates and then cancels a $2 sandbox ACH payment intent and creates and closes a service order when supported. It is separate from the local checks.
