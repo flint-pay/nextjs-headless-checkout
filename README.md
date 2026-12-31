@@ -6,7 +6,7 @@ Cedar & Stone is a fictional coffee roaster. Its checkout runs in your **Next.js
 
 ![Illustration of a Cedar & Stone checkout where 250 beans take $5 off a $35 brewing class, leaving $30 before tax](docs/preview.svg)
 
-[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-nextjs-headless-checkout) · [Checkout guide](https://developers.withflintpay.com/docs/guides/headless-checkout) · [All Flint examples](https://github.com/flint-pay/examples)
+[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-nextjs-headless-checkout) · [Checkout guide](https://developers.withflintpay.com/docs/guides/headless-checkout?ref=github-nextjs-headless-checkout) · [All Flint examples](https://github.com/flint-pay/examples)
 
 ## Quick start
 
@@ -49,7 +49,7 @@ The sample Bean Club awards 250 beans for joining and one bean for every $1 spen
 - Subscription signups don't accept rewards. They use a separate checkout with an optional 14-day trial.
 - Setup leaves an existing store program in place. If the key lacks loyalty permissions, the rest of the storefront still works.
 
-Use `commerce.loyalty.read` for the program and reward previews, `commerce.loyalty.write` for setup, `commerce.orders.write` to apply rewards, and `customers.sessions.write` for signed-in balances and activity. See [Loyalty points and rewards](https://developers.withflintpay.com/docs/guides/loyalty).
+Use `commerce.loyalty.read` for the program and reward previews, `commerce.loyalty.write` for setup, `commerce.orders.write` to apply rewards, and `customers.sessions.write` for signed-in balances and activity. See [Loyalty points and rewards](https://developers.withflintpay.com/docs/guides/loyalty?ref=github-nextjs-headless-checkout).
 
 ## What to customize
 
@@ -78,6 +78,6 @@ The server creates a headless checkout session. Customers can choose delivery or
 - The optional `npm run setup -- --check` creates and then cancels a $2 sandbox ACH payment intent and creates and closes a service order when supported. It is separate from the local checks.
 - The store redeems gift cards and can display Flint's verification frame after repeated failed codes. It doesn't sell gift cards.
 
-[Secure your checkout](https://developers.withflintpay.com/docs/guides/headless-checkout-security) · [Handle declines and retries](https://developers.withflintpay.com/docs/guides/declines-and-payment-attempts) · [Explore the Node.js storefront and cart](https://github.com/flint-pay/headless-storefront)
+[Secure your checkout](https://developers.withflintpay.com/docs/guides/headless-checkout-security?ref=github-nextjs-headless-checkout) · [Handle declines and retries](https://developers.withflintpay.com/docs/guides/declines-and-payment-attempts?ref=github-nextjs-headless-checkout) · [Explore the Node.js storefront and cart](https://github.com/flint-pay/headless-storefront)
 
 Adapted from the [original Cedar & Stone Next.js storefront](https://github.com/flint-pay/examples/tree/dab75c4b55cbf2080845f6e4d3b5ac5b6a780e01/headless/storefront-next) in Flint Pay examples. The original code and product illustrations are included under the [Apache License 2.0](LICENSE).
